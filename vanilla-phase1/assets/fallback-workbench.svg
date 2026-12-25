@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice">
+  <rect width="1440" height="900" fill="#161617"/>
+  <g stroke="#2E2C29" stroke-width="1">
+    <path d="M0 150 H1440 M0 300 H1440 M0 450 H1440 M0 600 H1440 M0 750 H1440"/>
+    <path d="M240 0 V900 M480 0 V900 M720 0 V900 M960 0 V900 M1200 0 V900"/>
+  </g>
+  <polyline points="120,620 260,590 380,470 540,510 720,340 900,380 1080,250 1320,210" stroke="#7D9B7A" stroke-opacity="0.4" stroke-width="2"/>
+  <polyline points="120,700 300,670 480,620 680,550 880,490 1120,420 1320,370" stroke="#C85A32" stroke-opacity="0.45" stroke-width="2"/>
+</svg>

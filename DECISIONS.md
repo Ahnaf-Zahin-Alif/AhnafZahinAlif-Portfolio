@@ -29,6 +29,7 @@
 | [D-024](#d-024-design-taste-frontend-anti-slop-audit-and-copy-hardening) | Design Taste Frontend Anti-Slop Audit & Copy Hardening | Accepted | 2026-11-25 |
 | [D-025](#d-025-golden-ratio-color-architecture-alignment) | Golden Ratio Color Architecture Alignment | Accepted | 2026-11-25 |
 | [D-026](#d-026-number-pop-in-transition-from-transitionsdev) | Number Pop-in Transition from transitions.dev | Accepted | 2026-11-25 |
+| [D-027](#d-027-vanilla-phase-1-scroll-driven-studio-prototype) | Vanilla Phase 1 Scroll-Driven Studio Prototype | Accepted | 2026-12-25 |
 
 ---
 
@@ -494,3 +495,18 @@
 - **Rejected Alternatives**:
   - Using a generic third-party counter package (e.g. `react-countup`): Rejected because it introduces an unnecessary external dependency, lacks the distinctive 3D drum swap motion of transitions.dev, and causes bundle bloat.
   - Doing a full-string fade transition: Rejected because animating individual changed digits while holding identical leading digits stationary provides far superior visual craft and readability.
+
+---
+
+### D-027: Vanilla Phase 1 Scroll-Driven Studio Prototype
+- **Status**: Accepted
+- **Context**: The user requested a standalone single-page scroll-driven interactive website using plain HTML, CSS, and modular vanilla JavaScript (no React, no bundler, no Three.js) with single-source data (`js/data.js`), sticky full-viewport stages, a folding/unfolding dark-glass floating navbar with SVG progress ring and sound toggle, lazy-loaded WebGL/canvas placeholders with SVG fallbacks, and a client-side booking configurator and FAQ accordion.
+- **Decision**:
+  - Create the Phase 1 prototype inside a dedicated `vanilla-phase1/` directory so the existing Next.js portfolio in `src/` remains intact and deployable without disruption.
+  - Apply the user-selected Slate & Terracotta tokens (`#161617`, `#F4F0EB`, `#C85A32`, `#7D9B7A`) with `Oswald`, `Space Grotesk`, and `JetBrains Mono` and `tabular-nums`.
+  - Centralize all copy, projects, ledger dates, locations, pricing tiers, add-ons, and FAQs in `vanilla-phase1/js/data.js` sourced from `Portfolio-content.md` and `src/data/projects.ts`.
+  - Share one `mountWebGLStage` helper (`vanilla-phase1/js/scenes/gl-placeholder.js`) across lazy-loaded stage modules, keeping crisp SVG fallback images directly behind every `<canvas>`.
+- **Why**: Satisfies all Phase 1 vanilla architecture requirements cleanly, preserves zero-build portability, respects `prefers-reduced-motion: reduce`, and avoids disturbing the production Next.js codebase.
+- **Rejected Alternatives**:
+  - Overwriting the Next.js root app with plain HTML/JS: Rejected because it would discard the working Next.js portfolio requested in prior sessions.
+  - Duplicating WebGL boilerplate across each stage file: Rejected to keep scene modules dry and maintainable.

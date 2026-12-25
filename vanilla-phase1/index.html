@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Md. Ahnaf Zahin Alif — Scroll-Driven Systems Studio</title>
+  <meta
+    name="description"
+    content="Scroll-driven architecture showcase and engineering engagement studio by Md. Ahnaf Zahin Alif."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Oswald:wght@500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/navbar.css" />
+  <link rel="stylesheet" href="./css/sections.css" />
+</head>
+<body>
+  <a class="skip-link" href="#stage-hero">Skip to content</a>
+
+  <!-- Floating Dark-Glass Pill Navbar -->
+  <header class="floating-nav" id="floating-nav" data-state="unfolded" data-tray="closed">
+    <div class="nav-pill">
+      <a href="#stage-hero" class="nav-brand" aria-label="Ahnaf Zahin Alif — Top">
+        <span class="nav-monogram" aria-hidden="true">AZ</span>
+        <span class="nav-brand-text">MD. AHNAF</span>
+      </a>
+
+      <div class="nav-depth" aria-live="polite">
+        <span class="nav-depth-index" id="nav-depth-index">01</span>
+        <span class="nav-depth-sep">/</span>
+        <span class="nav-depth-label" id="nav-depth-label">IDENTITY</span>
+        <span class="nav-depth-pct tabular-nums" id="nav-depth-pct">00%</span>
+      </div>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="nav-sound-btn"
+          id="sound-toggle"
+          aria-pressed="false"
+          aria-label="Toggle studio sound feedback"
+        >
+          <span class="sound-bars" aria-hidden="true">
+            <i></i><i></i><i></i>
+          </span>
+          <span class="sound-label" id="sound-label">SFX OFF</span>
+        </button>
+
+        <a href="#booking" class="nav-cta">BOOK SCOPE</a>
+
+        <div class="nav-ring" aria-hidden="true" title="Global scroll depth">
+          <svg viewBox="0 0 36 36" class="ring-svg">
+            <circle class="ring-track" cx="18" cy="18" r="15" />
+            <circle class="ring-progress" id="nav-ring-progress" cx="18" cy="18" r="15" />
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Unfolded Preview Card Tray (shown on scroll up or hover) -->
+    <nav class="nav-preview-tray" id="nav-preview-tray" aria-label="Section preview navigation">
+      <div class="nav-preview-grid" id="nav-preview-grid"></div>
+    </nav>
+  </header>
+
+  <main id="scroll-root">
+    <!-- STAGE 01: Sticky Full-Viewport Hero -->
+    <section
+      id="stage-hero"
+      class="scroll-track scroll-track--hero"
+      data-stage="01"
+      data-label="IDENTITY"
+      data-scene="hero"
+    >
+      <div class="sticky-stage">
+        <img
+          src="./assets/fallback-hero.svg"
+          alt=""
+          aria-hidden="true"
+          class="stage-fallback-img"
+        />
+        <canvas class="stage-canvas" data-canvas="hero" aria-hidden="true"></canvas>
+
+        <div class="stage-inner hero-grid">
+          <div class="hero-top-meta">
+            <span class="mono-tag" id="hero-role-tag">01 // FULLSTACK SWE</span>
+            <span class="mono-tag mono-tag--sage" id="hero-status-tag">DHAKA GMT+6 • BUP ICT</span>
+          </div>
+
+          <div class="hero-center">
+            <h1 class="display-title hero-headline" id="hero-headline">
+              SYSTEMS.<br />ALGORITHMS.<br />ARCHITECTURE.
+            </h1>
+            <div class="hero-portrait-frame">
+              <img
+                src="./assets/profile.jpg"
+                alt="Portrait of Md. Ahnaf Zahin Alif"
+                class="hero-portrait-img"
+                width="320"
+                height="420"
+              />
+              <div class="hero-portrait-caption mono-tag">
+                <span>CGPA 3.92</span>
+                <span>500+ CP</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-bottom-meta">
+            <p class="hero-summary" id="hero-summary"></p>
+            <div class="hero-actions">
+              <a href="#stage-workbench" class="btn btn--primary">INSPECT WORKBENCH</a>
+              <a href="#booking" class="btn btn--ghost">CONFIGURE ENGAGEMENT</a>
+            </div>
+            <div class="stage-progress-readout mono-tag tabular-nums">
+              STAGE DEPTH <span data-stage-pct="01">00%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 02: Sticky Systems Architecture & Manifesto -->
+    <section
+      id="stage-systems"
+      class="scroll-track scroll-track--systems"
+      data-stage="02"
+      data-label="SYSTEMS"
+      data-scene="systems"
+    >
+      <div class="sticky-stage">
+        <img
+          src="./assets/fallback-systems.svg"
+          alt=""
+          aria-hidden="true"
+          class="stage-fallback-img"
+        />
+        <canvas class="stage-canvas" data-canvas="systems" aria-hidden="true"></canvas>
+
+        <div class="stage-inner systems-stage-layout">
+          <div class="stage-head-row">
+            <div>
+              <span class="mono-tag accent">02 // ARCHITECTURAL CORE</span>
+              <h2 class="display-subtitle">STICKY STAGE ENGINE • SCROLL-SCRUBBED</h2>
+            </div>
+            <span class="mono-tag tabular-nums">DEPTH <span data-stage-pct="02">00%</span></span>
+          </div>
+
+          <div class="systems-pillars" id="systems-pillars"></div>
+
+          <div class="systems-stack-strip" id="systems-stack-strip"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 03: Sticky Selected Work Showcase -->
+    <section
+      id="stage-workbench"
+      class="scroll-track scroll-track--workbench"
+      data-stage="03"
+      data-label="WORKBENCH"
+      data-scene="workbench"
+    >
+      <div class="sticky-stage">
+        <img
+          src="./assets/fallback-workbench.svg"
+          alt=""
+          aria-hidden="true"
+          class="stage-fallback-img"
+        />
+        <canvas class="stage-canvas" data-canvas="workbench" aria-hidden="true"></canvas>
+
+        <div class="stage-inner workbench-stage-layout">
+          <div class="stage-head-row">
+            <div>
+              <span class="mono-tag accent">03 // SELECTED WORK</span>
+              <h2 class="display-subtitle">PRODUCTION &amp; LAB ARCHITECTURE</h2>
+            </div>
+            <div class="workbench-counter mono-tag tabular-nums">
+              ACTIVE SPEC <span id="workbench-active-num">01</span> / <span id="workbench-total-num">07</span>
+            </div>
+          </div>
+
+          <div class="workbench-viewport">
+            <article class="workbench-featured" id="workbench-featured"></article>
+            <aside class="workbench-rail" id="workbench-rail" aria-label="Project selector"></aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 04: Timeline, Locations & Credentials -->
+    <section
+      id="stage-ledger"
+      class="static-band"
+      data-stage="04"
+      data-label="LEDGER"
+    >
+      <div class="band-inner">
+        <div class="stage-head-row">
+          <div>
+            <span class="mono-tag accent">04 // TIMELINE &amp; LOCATIONS</span>
+            <h2 class="display-subtitle">ACADEMIC &amp; DELIVERY LEDGER</h2>
+          </div>
+          <span class="mono-tag">SINGLE-SOURCE DATA.JS</span>
+        </div>
+
+        <div class="ledger-grid" id="ledger-grid"></div>
+        <div class="locations-strip" id="locations-strip"></div>
+      </div>
+    </section>
+
+    <!-- STAGE 05: Client-Side Booking & Scope Configurator -->
+    <section
+      id="booking"
+      class="static-band static-band--surface"
+      data-stage="05"
+      data-label="BOOKING"
+    >
+      <div class="band-inner">
+        <div class="stage-head-row">
+          <div>
+            <span class="mono-tag accent">05 // INTERACTIVE CONFIGURATOR</span>
+            <h2 class="display-subtitle">BOOKING &amp; SCOPE ESTIMATOR</h2>
+          </div>
+          <span class="mono-tag mono-tag--sage">CLIENT-SIDE LIVE ESTIMATE</span>
+        </div>
+
+        <div class="configurator-layout">
+          <div class="configurator-controls" id="configurator-controls">
+            <div class="config-block">
+              <h3 class="config-label mono-tag">01. SELECT ARCHITECTURE TRACK</h3>
+              <div class="tier-grid" id="config-tiers" role="radiogroup" aria-label="Architecture track"></div>
+            </div>
+
+            <div class="config-block">
+              <h3 class="config-label mono-tag">02. ADD TECHNICAL MODULES</h3>
+              <div class="addon-grid" id="config-addons"></div>
+            </div>
+
+            <div class="config-block config-split">
+              <div>
+                <label for="config-date" class="config-label mono-tag">03. TARGET START WINDOW</label>
+                <select id="config-date" class="flat-select"></select>
+              </div>
+              <div>
+                <label for="config-location" class="config-label mono-tag">04. ENGAGEMENT REGION</label>
+                <select id="config-location" class="flat-select"></select>
+              </div>
+            </div>
+
+            <div class="config-block">
+              <label for="config-notes" class="config-label mono-tag">05. PROJECT BRIEF / CONSTRAINTS</label>
+              <input
+                type="text"
+                id="config-notes"
+                class="flat-input"
+                placeholder="e.g. ACID ticketing DB + Next.js checkout integration"
+              />
+            </div>
+          </div>
+
+          <aside class="configurator-summary" aria-label="Booking summary">
+            <div class="summary-header">
+              <span class="mono-tag">ESTIMATED SCOPE</span>
+              <span class="mono-tag mono-tag--sage" id="summary-window-badge">AVAILABLE</span>
+            </div>
+
+            <div class="summary-price-row">
+              <span class="summary-currency mono-tag">USD</span>
+              <strong class="summary-price tabular-nums" id="summary-price">$0</strong>
+            </div>
+
+            <div class="summary-meta-grid mono-tag tabular-nums">
+              <div>
+                <span class="muted">TIMELINE</span>
+                <strong id="summary-duration">0 WEEKS</strong>
+              </div>
+              <div>
+                <span class="muted">REGION</span>
+                <strong id="summary-region">DHAKA / REMOTE</strong>
+              </div>
+            </div>
+
+            <ul class="summary-breakdown" id="summary-breakdown"></ul>
+
+            <div class="summary-actions">
+              <a id="summary-mailto" href="mailto:ahnafzahinalif@gmail.com" class="btn btn--primary btn--full">
+                DISPATCH BRIEF VIA EMAIL
+              </a>
+              <button type="button" id="summary-copy-btn" class="btn btn--ghost btn--full">
+                COPY CONFIGURED BRIEF
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- STAGE 06: Interactive FAQ Accordion -->
+    <section
+      id="stage-faq"
+      class="static-band"
+      data-stage="06"
+      data-label="FAQ"
+    >
+      <div class="band-inner faq-layout">
+        <div class="faq-intro">
+          <span class="mono-tag accent">06 // SPECIFICATIONS &amp; FAQ</span>
+          <h2 class="display-subtitle">ARCHITECTURE &amp; DELIVERY QUESTIONS</h2>
+          <p class="prose-muted">
+            Structured answers on backend concurrency, deployment workflows, progressive enhancement, and engagement availability.
+          </p>
+          <div class="lazy-telemetry mono-tag" id="lazy-status-box">
+            LAZY SCENE MODULES: <span id="lazy-loaded-count" class="tabular-nums">0 / 3</span> LOADED
+          </div>
+        </div>
+
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" data-stage="07" data-label="DISPATCH">
+    <div class="band-inner footer-grid">
+      <div>
+        <span class="mono-tag accent">07 // TERMINAL DISPATCH</span>
+        <h2 class="display-title footer-title">ENGINEERED FOR SCALE.</h2>
+      </div>
+      <div class="footer-links mono-tag" id="footer-links"></div>
+    </div>
+    <div class="band-inner footer-bottom mono-tag">
+      <span>© <span id="footer-year"></span> MD. AHNAF ZAHIN ALIF • DHAKA, BANGLADESH</span>
+      <a href="#stage-hero">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

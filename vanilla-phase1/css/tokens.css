@@ -1,0 +1,29 @@
+:root {
+  /* Slate & Terracotta Tokens */
+  --bg: #161617;
+  --surface: #1F1E1D;
+  --surface-alt: #242220;
+  --border: #2E2C29;
+  --border-strong: #43403B;
+
+  --ink: #F4F0EB;
+  --ink-muted: #A39E95;
+  --ink-dim: #757068;
+
+  --accent: #C85A32;
+  --accent-hover: #B04D29;
+  --sage: #7D9B7A;
+
+  /* Fonts */
+  --font-display: "Oswald", sans-serif;
+  --font-body: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Scroll & Motion */
+  --nav-height: 54px;
+  --container-max: 1280px;
+  --ease-out: cubic-bezier(0.19, 1, 0.22, 1);
+
+  /* Updated continuously by scroll-engine.js */
+  --global-progress: 0;
+}

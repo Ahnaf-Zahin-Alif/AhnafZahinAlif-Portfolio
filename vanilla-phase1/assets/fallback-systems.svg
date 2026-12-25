@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice">
+  <rect width="1440" height="900" fill="#161617"/>
+  <g stroke="#2E2C29" stroke-width="1">
+    <rect x="140" y="140" width="320" height="180"/>
+    <rect x="560" y="360" width="320" height="180"/>
+    <rect x="980" y="140" width="320" height="180"/>
+    <rect x="980" y="580" width="320" height="180"/>
+    <path d="M460 230 H510 V450 H560"/>
+    <path d="M880 450 H930 V230 H980"/>
+    <path d="M880 450 H930 V670 H980"/>
+  </g>
+  <g stroke="#C85A32" stroke-opacity="0.35" stroke-width="1.5">
+    <rect x="560" y="360" width="320" height="180"/>
+    <line x1="140" y1="140" x2="170" y2="140"/>
+    <line x1="140" y1="140" x2="140" y2="170"/>
+  </g>
+  <circle cx="560" cy="450" r="5" fill="#7D9B7A"/>
+  <circle cx="880" cy="450" r="5" fill="#C85A32"/>
+</svg>

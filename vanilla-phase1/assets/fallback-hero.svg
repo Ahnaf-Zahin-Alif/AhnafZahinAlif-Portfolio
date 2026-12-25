@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice">
+  <rect width="1440" height="900" fill="#161617"/>
+  <g stroke="#2E2C29" stroke-width="1">
+    <line x1="120" y1="0" x2="120" y2="900"/>
+    <line x1="480" y1="0" x2="480" y2="900"/>
+    <line x1="960" y1="0" x2="960" y2="900"/>
+    <line x1="1320" y1="0" x2="1320" y2="900"/>
+    <line x1="0" y1="220" x2="1440" y2="220"/>
+    <line x1="0" y1="680" x2="1440" y2="680"/>
+  </g>
+  <g stroke="#C85A32" stroke-opacity="0.22" stroke-width="1.25">
+    <circle cx="720" cy="450" r="290"/>
+    <circle cx="720" cy="450" r="190" stroke-dasharray="6 8"/>
+    <rect x="430" y="160" width="580" height="580"/>
+  </g>
+  <path d="M0 780 Q360 660 720 750 T1440 700" stroke="#7D9B7A" stroke-opacity="0.28" stroke-width="1.5"/>
+</svg>
